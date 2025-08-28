@@ -1,0 +1,70 @@
+
+> rest-express@1.0.0 dev
+5:12:40 PM [express] serving on port 5000s
+Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Chat API error: error: invalid input syntax for type uuid: "test-user-001"
+    at file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1345:74
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-serverless/session.ts:102:18)
+    at async DatabaseStorage.getConversationsByUser (/home/runner/workspace/server/storage.ts:97:12)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:495:27) {
+  length: 145,
+  severity: 'ERROR',
+  code: '22P02',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "unnamed portal parameter $1 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'uuid.c',
+  line: '133',
+  routine: 'string_to_uuid'
+}
+5:13:50 PM [express] POST /api/chat 500 in 636ms :: {"success":false,"response":"I'm experiencing te…
+Chat API error: error: invalid input syntax for type uuid: "+447900086424"
+    at file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1345:74
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-serverless/session.ts:102:18)
+    at async DatabaseStorage.getConversationsByUser (/home/runner/workspace/server/storage.ts:97:12)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:495:27) {
+  length: 145,
+  severity: 'ERROR',
+  code: '22P02',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "unnamed portal parameter $1 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'uuid.c',
+  line: '133',
+  routine: 'string_to_uuid'
+}
+5:13:59 PM [express] POST /api/chat 500 in 160ms :: {"success":false,"response":"I'm experiencing te…
+5:13:59 PM [express] POST /api/admin/test/whatsapp-chat 500 in 185ms :: {"success":false,"message":"…
+🔧 TwilioService.sendWhatsAppMessage called with: { to: '+447900086424', messageLength: 68 }
+✅ Twilio credentials configured: { accountSid: 'SET', authToken: 'SET', whatsappNumber: '+14155238886' }
+📤 Creating Twilio message: { from: 'whatsapp:+14155238886', to: 'whatsapp:+447900086424' }
+✅ WhatsApp message sent successfully: {
+  sid: 'SM75fb90f533964f87e90421795719e374',
+  status: 'queued',
+  to: 'whatsapp:+447900086424',
+  from: 'whatsapp:+14155238886'
+}
+5:14:05 PM [express] POST /api/admin/test/whatsapp 200 in 409ms :: {"success":true,"message":"WhatsA…
+Email test error: TypeError: EmailService.sendEmail is not a function
+    at <anonymous> (/home/runner/workspace/server/routes.ts:1053:39)
+5:14:08 PM [express] POST /api/admin/test/email 500 in 93ms :: {"success":false,"message":"EmailServ…
